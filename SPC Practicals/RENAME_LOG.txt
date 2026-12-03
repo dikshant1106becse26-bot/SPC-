@@ -1,0 +1,90 @@
+Practical | Original file | Created
+
+Practical 01 - Why Learn C - Introduction.c | main.cpp | 2026-08-19 23:28
+Practical 02 - Global and Local Variables.c | G701.c | 2026-08-24 14:47
+Practical 03 - Pens and Notebooks Bill.c | 2ns september.cpp | 2026-09-02 15:07
+Practical 04 - Leap Year Checker.c | leap year.cpp | 2026-09-06 18:24
+Practical 05 - Format Specifiers.c | 7 september.cpp | 2026-09-07 14:10
+Practical 06 - Reading an Integer and a Character.c | 7 sep 2nd.cpp | 2026-09-07 14:30
+Practical 07 - Reading Two Values.c | t sep 3rd.cpp | 2026-09-07 14:59
+Practical 08 - Student Marks Total and Average.c | student marks total and average.cpp | 2026-09-17 22:48
+Practical 09 - Arithmetic Operations Calculator.c | basic calculator.cpp | 2026-09-17 23:22
+Practical 10 - Even or Odd.c | even or odd.cpp | 2026-09-17 23:29
+Practical 11 - Greater of Two Numbers.c | find the greater number.cpp | 2026-09-17 23:34
+Practical 12 - Simple Interest.c | calculate simple interest.cpp | 2026-09-18 16:23
+Practical 13 - ATM Withdrawal Validation.c | ATM withdrawal validation.c | 2026-10-05 11:43
+Practical 14 - Electricity Bill Surcharge.c | electricity bill surcharge.c | 2026-10-05 12:02
+Practical 15 - Character Type Checker.c | character type checker.c | 2026-10-05 12:21
+Practical 16 - Day of the Week using switch.c | cal.c | 2026-10-06 11:34
+Practical 17 - Restaurant Menu using switch.c | restaurant menu.c | 2026-10-06 11:42
+Practical 18 - Menu Driven Calculator using switch.c | simple calculator.c | 2026-10-06 12:11
+Practical 19 - First 10 Natural Numbers using while.c | print first 10 natural numbers.c | 2026-10-08 09:53
+Practical 20 - continue Statement in for Loop.c | calll.c | 2026-10-09 14:23
+Practical 21 - Infinite Loop with break.c | 12oct.c | 2026-10-12 12:23
+Practical 22 - Multiplication Table.c | multiplication table.c | 2026-10-12 12:27
+Practical 23 - Factorial using Loop.c | calculate the factorial of a number.c | 2026-10-12 12:34
+Practical 24 - Even Numbers up to N.c | print even number till a given number.c | 2026-10-12 12:51
+Practical 25 - Prime Number Checker.c | prime number checker.c | 2026-10-14 10:24
+Practical 26 - Function with Arguments and Return Value.c | 21oct.c | 2026-10-21 10:38
+Practical 27 - Factorial using Recursion.c | factorial of a number using function.c | 2026-10-21 10:41
+Practical 28 - Call by Value - Swap.c | 26 oct.c | 2026-10-26 11:12
+Practical 29 - Function without Arguments and without Return Value.c | newwww.c | 2026-10-26 12:03
+Practical 30 - Function without Arguments and with Return Value.c | fujnction wihtout argument and with return values.c | 2026-10-26 12:09
+Practical 31 - Function with Arguments and without Return Value.c | functions with arguments and without return values.c | 2026-10-26 12:17
+Practical 32 - Student Report Card.c | code1.c | 2026-10-27 11:57
+Practical 33 - Data Types, Modifiers and sizeof.c | experiment 5.c | 2026-10-27 12:42
+Practical 34 - Operators in C.c | experiment 6.c | 2026-10-27 12:47
+Practical 35 - Ternary Operator and Type Casting.c | experiment 7.c | 2026-10-27 12:52
+Practical 36 - Right Triangle Star Pattern.c | 28oct.c | 2026-10-28 14:15
+Practical 37 - Inverted Triangle Star Pattern.c | 28oct part2.c | 2026-10-28 14:30
+Practical 38 - Alphabet Pattern.c | part 3.c | 2026-10-28 14:54
+Practical 39 - Right Aligned Triangle Star Pattern.c | part4.c | 2026-10-28 15:11
+Practical 40 - Inverted Right Aligned Star Pattern.c | part5.c | 2026-10-28 15:31
+Practical 41 - Star Pyramid.c | part6.c | 2026-10-28 15:35
+Practical 42 - Evaluating Equations.c | experiment 9.c | 2026-11-01 16:15
+Practical 43 - Grade Calculator using if-else and switch.c | experiment 10.c | 2026-11-01 16:19
+Practical 44 - Pass and Fail Count using Array.c | 12 november.c | 2026-11-12 09:18
+Practical 45 - Game Players per Round.c | 12 november par2.c | 2026-11-12 10:30
+Practical 46 - Fibonacci Series.c | cat 3 exam prep questions/fibonacci series.c | 2026-11-13 12:47
+Practical 47 - Reverse a Number.c | cat 3 exam prep questions/reverse a number.c | 2026-11-13 22:02
+Practical 48 - Palindrome Number.c | cat 3 exam prep questions/palindrome number.c | 2026-11-13 22:14
+Practical 49 - Sum of Digits.c | cat 3 exam prep questions/sum of numbers.c | 2026-11-13 22:21
+Practical 50 - Hollow Diamond Pattern.c | cat 3 practice questions/hollow diamond.c | 2026-11-14 00:01
+Practical 51 - Number Palindrome Pyramid.c | cat 3 practice questions/number palindrome pyramid.c | 2026-11-14 00:21
+Practical 52 - Floyds Triangle Zig-Zag.c | cat 3 practice questions/floyds triangle.c | 2026-11-14 00:30
+Practical 53 - Hollow Number Pyramid.c | cat 3 practice questions/hollow pyramid number.c | 2026-11-14 00:41
+Practical 54 - Array Input and Output.c | cat 3 practice questions/16 november.c | 2026-11-16 11:37
+Practical 55 - Largest and Smallest Number.c | cat 3 practice questions/12 novermber part 2 .c | 2026-11-16 12:29
+Practical 56 - Update an Element in an Array.c | cat 3 practice questions/17 november.c | 2026-11-17 11:45
+Practical 57 - Insert an Element in an Array.c | cat 3 practice questions/17 novemberpart2.c | 2026-11-17 12:10
+Practical 58 - Bubble Sort.c | array day 2.c | 2026-11-18 10:19
+Practical 59 - Read and Display a Matrix.c | 2d array.c | 2026-11-19 09:49
+Practical 60 - Matrix Addition.c | array ques2.c | 2026-11-19 10:26
+Practical 61 - Student Totals, Topper and Subject Averages.c | 26 november.c | 2026-11-26 09:33
+Practical 62 - Seat Booking System using 2D Array.c | 26 november question 2.c | 2026-11-26 09:50
+Practical 63 - Student Record using Structure.c | 1 december.c | 2026-12-01 11:55
+Practical 64 - Shopping Bill Calculator.c | shopping bill calculator.c | 2026-12-01 12:46
+Practical 65 - Employee Salary using Structure.c | employee salary calculator.c | 2026-12-01 12:48
+Practical 66 - Student Results using Array of Structures.c | 2 december.c | 2026-12-02 14:12
+
+Removed as duplicates or empty (kept in 'SPC Practicals - removed duplicates'):
+
+2nd project 3rd sep.cpp | same as Practical 12 (basic calculator)
+4th rpoject spc.cpp | same as Practical 13 (even or odd)
+total bill question1.cpp | same as Practical 03 (pens and notebooks bill)
+if else ladder.cpp | unfinished grade ladder; Practical 55 (experiment 10) is the complete version
+first 10 natural numbers.c | copy of Practical 23
+leap year checker.c | unfinished leap year program; Practical 06 is the complete version
+factorial part2.c | same as Practical 29 (factorial using loop)
+prime number checkerrr.c | same as Practical 32 (prime number checker)
+palindrome number checker.c | empty file (palindrome is done in Practical 63)
+fibbonacci series.c | empty file (fibonacci is done in Practical 60)
+experiment 8.c | exact copy of Practical 43 (experiment 5)
+experiment ternary.c | copy of Practical 44 (experiment 6)
+tirangle.c | same as Practical 46 (star triangle)
+cat 3 exam prep questions/factorial of a number.c | same as Practical 29 (factorial using loop)
+cat 3 exam prep questions/prime number.c | same as Practical 32 (prime number checker)
+cat 3 exam prep questions/triangle.c | same as Practical 46 (star triangle)
+cat 3 exam prep questions/pyramid.c | same as Practical 51 (star pyramid)
+array da2 part2.c | exact copy of Practical 75 (bubble sort)
+array 18 nov.c | same as Practical 75 (bubble sort)
